@@ -8,7 +8,7 @@ On your new computer:
 
 ```bash
 # Clone this repo
-git clone https://github.com/YOUR_USERNAME/claude-code-config.git
+git clone https://github.com/leehnetinka2033/claude-code-config.git
 cd claude-code-config
 
 # Run setup script
