@@ -42,6 +42,16 @@ This setup enables:
 
 Edit files in this repo and push to GitHub. Pull changes on other machines to sync settings.
 
+## Setting Up for Specific Projects
+
+To add Claude Code settings to a specific project (like futureai):
+```bash
+./setup-project.sh /path/to/your/project
+
+# Example for futureai-Main:
+./setup-project.sh ~/Documents/GitHub/futureai-Main
+```
+
 ## Backup Your Current Settings
 
 Before applying these settings on a new machine:
