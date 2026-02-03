@@ -1,0 +1,22 @@
+# Backup files
+*.backup
+*.backup.*
+*.bak
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local project settings (if you don't want to share project-specific configs)
+.claude/
+
+# Temporary files
+*.tmp
+*.temp
